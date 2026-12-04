@@ -24,14 +24,14 @@ This repository brings together practical-class videos, Google Colab notebooks, 
 └── README.md
 ```
 
-Each practical-class folder will be expanded with the original `.ipynb` notebook, supporting Python files, exercises, and lesson notes as they are added.
+Each practical-class folder will be expanded with the original `.ipynb` notebook, supporting Python files, and lesson notes as they are added.
 
 ## How to use the materials
 
 1. Open the relevant Google Colab notebook.
 2. Use **File → Save a copy in Drive** if you want your own editable copy.
 3. Watch the corresponding practical video.
-4. Run the code cells, modify examples, and complete the exercises.
+4. Run the code cells, modify examples.
 5. Return to this repository for updates and additional resources.
 
 ## About
