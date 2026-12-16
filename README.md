@@ -11,6 +11,8 @@ This repository brings together practical-class videos, Google Colab notebooks, 
 | 01 | Python fundamentals — see the linked notebook for the exact lesson scope | [Open notebook](https://colab.research.google.com/drive/129FlFyFj8XUe-2Rd6pNTqikp8altuDJx?usp=sharing) | [Watch video](https://youtu.be/KZ9lpyplC7Y) |
 | 02 | Python data structures: strings, lists, tuples, and dictionaries | [Open notebook](https://colab.research.google.com/drive/1uhv4wVKnOcTy0sKRjkPQmrPnEALeyxS_?usp=sharing) | [Watch video](https://youtu.be/_G3fq5Igu34) |
 | 02b | Python data structures: set | [Open notebook](https://colab.research.google.com/drive/1aZJaU2WlrbJhDRlHTrJsSTHZgzvYstSE?usp=sharing) | [Watch video](https://youtu.be/zcEonTPoOfk?si=91dgBKdvlXJ-m3Ab) |
+| 03 | Conditional Statements and Logical Operators | [Open notebook](https://colab.research.google.com/drive/18JNxk5aeu8yZQKZGWDd-VoVuCqU3reul?usp=sharing) | [Watch video](https://youtu.be/wmNDFPPzhhs?si=Tg5UeDimEAoTofY8) |
+
 
 
 ## Repository structure
