@@ -1,8 +1,8 @@
 # iDICE Northwest AI/ML Practicals
 
-A growing collection of practical learning materials documenting my journey through the iDICE Northwest Advanced AI/ML programme.
+A growing collection of practical learning materials documenting my journey through the iDICE Northwest Advanced AI/ML program. 
 
-This repository brings together practical-class videos, Google Colab notebooks, code examples, exercises, and supporting learning notes in one place.
+This repository brings together practical-class videos, Google Colab notebooks, code examples, exercises, and supporting learning notes in one place. Most parts of the tutorial were delivered in **Hausa**. This to ensure easy understanding and measurable impact.
 
 ## Practical classes
 
@@ -21,25 +21,22 @@ This repository brings together practical-class videos, Google Colab notebooks, 
 ```text
 .
 .
+idice-northwest-ai-ml-practicals/
+│
 ├── 01-python-fundamentals/
-│   └── README.md
 │
 ├── 02-python-data-structures/
-│   └── README.md
 │
 ├── 03-python-conditional-statements/
-│   └── README.md
 │
 ├── 04-python-functions/
-│   ├── README.md
-│   └── practical-04-functions.ipynb
 │
 ├── 05-python-file-handling/
-│   ├── README.md
-│   └── practical-05-file-handling.ipynb
 │
 ├── assets/
+│
 ├── resources/
+│
 └── README.md
 ```
 
