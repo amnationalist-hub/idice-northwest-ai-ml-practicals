@@ -20,10 +20,24 @@ This repository brings together practical-class videos, Google Colab notebooks, 
 
 ```text
 .
+.
 ├── 01-python-fundamentals/
 │   └── README.md
+│
 ├── 02-python-data-structures/
 │   └── README.md
+│
+├── 03-python-conditional-statements/
+│   └── README.md
+│
+├── 04-python-functions/
+│   ├── README.md
+│   └── practical-04-functions.ipynb
+│
+├── 05-python-file-handling/
+│   ├── README.md
+│   └── practical-05-file-handling.ipynb
+│
 ├── assets/
 ├── resources/
 └── README.md
