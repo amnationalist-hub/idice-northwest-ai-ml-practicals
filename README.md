@@ -13,6 +13,7 @@ This repository brings together practical-class videos, Google Colab notebooks, 
 | 02b | Python data structures: set | [Open notebook](https://colab.research.google.com/drive/1aZJaU2WlrbJhDRlHTrJsSTHZgzvYstSE?usp=sharing) | [Watch video](https://youtu.be/zcEonTPoOfk?si=91dgBKdvlXJ-m3Ab) |
 | 03 | Conditional Statements and Logical Operators | [Open notebook](https://colab.research.google.com/drive/18JNxk5aeu8yZQKZGWDd-VoVuCqU3reul?usp=sharing) | [Watch video](https://youtu.be/wmNDFPPzhhs?si=Tg5UeDimEAoTofY8) |
 | 04 | Python Functions & Return Statement  | [Open notebook](https://colab.research.google.com/drive/1W0YIS_D5i3MSeTJn_EqSp37pO-IQo1me?usp=sharing) | [Watch video](https://youtu.be/sNz1NMpN7ZE) |
+| 05 | Python File Handling  | [Open notebook](https://colab.research.google.com/drive/1SxbsLFC9rQB02-MetwHvduvrQ5C11g2g?usp=sharing) | [Watch video](https://youtu.be/-S-RxGGkHnY?si=m3Q69QufAotV1oyj) |
 
 
 
